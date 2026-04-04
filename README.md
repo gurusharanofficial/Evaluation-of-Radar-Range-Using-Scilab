@@ -68,7 +68,8 @@ plot(pmin, Rmax3);
 ```
 
 output waveform
-img width="1733" height="979" alt="Screenshot 2026-03-27 120516" src="https://github.com/user-attachments/assets/df72f312-b6d5-435d-8626-6dc1335a4e68" />
+
+<img width="1733" height="979" alt="Screenshot 2026-03-27 120516" src="https://github.com/user-attachments/assets/df72f312-b6d5-435d-8626-6dc1335a4e68" />
 
 Tabulation
 <img width="1338" height="1933" alt="image" src="https://github.com/user-attachments/assets/e72d8f14-cd4d-4715-b1de-dfca2e8f40f7" />
