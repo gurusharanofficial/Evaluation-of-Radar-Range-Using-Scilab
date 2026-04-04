@@ -1,9 +1,11 @@
 # Evaluation-of-Radar-Range-Using-Scilab
 
 Aim
+
 To calculate the maximum range of a radar system using the Radar Range Equation and verify the results through Scilab programming.
 
 Theory
+
 The Radar Range Equation is a key relationship used in radar system design to determine the maximum distance (range) at which a radar can detect a target.
 
 It is expressed as:
@@ -69,6 +71,8 @@ output waveform
 img width="1733" height="979" alt="Screenshot 2026-03-27 120516" src="https://github.com/user-attachments/assets/df72f312-b6d5-435d-8626-6dc1335a4e68" />
 
 Tabulation
+<img width="1338" height="1933" alt="image" src="https://github.com/user-attachments/assets/e72d8f14-cd4d-4715-b1de-dfca2e8f40f7" />
 
 Result
+
 Thus, the maximum range of a radar system calculated using the Radar Range Equation is successfully verified using Scilab programming.# RADAR-RANGE-EQUATION
