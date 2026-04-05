@@ -12,6 +12,7 @@ It is expressed as:
 <img width="785" height="399" alt="image" src="https://github.com/user-attachments/assets/dd1ac585-d6ec-42d7-83d8-8deb63ff6237" />
 
 Algorithm
+
 1. Initialize constants:
 >λ (wavelength) = 0.03 m
 >σ (radar cross section) = 1 m²
@@ -29,6 +30,7 @@ Algorithm
 >Pm vs Rmax
 
 Procedure
+
 1. Refer to the Algorithm and write the Scilab code for the experiment.
 2. Open Scilab on your system.
 3. Create a New Editor File:
@@ -72,6 +74,7 @@ output waveform
 <img width="1733" height="979" alt="Screenshot 2026-03-27 120516" src="https://github.com/user-attachments/assets/df72f312-b6d5-435d-8626-6dc1335a4e68" />
 
 Tabulation
+
 <img width="1338" height="1933" alt="image" src="https://github.com/user-attachments/assets/e72d8f14-cd4d-4715-b1de-dfca2e8f40f7" />
 
 Result
